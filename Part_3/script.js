@@ -1,5 +1,5 @@
 // YouTube Playlist: https://www.youtube.com/playlist?list=PL-osiE80TeTucQUM10Ezv4S7SVoFozLMK
-// Video for this Part 1 Exercise: https://www.youtube.com/watch?v=8JgU2WmrZXI&list=PL-osiE80TeTucQUM10Ezv4S7SVoFozLMK&index=2&ab_channel=CoreySchafer
+// Video for this Part 3 Exercise: https://www.youtube.com/watch?v=cdPS-lmlwco&list=PL-osiE80TeTucQUM10Ezv4S7SVoFozLMK&index=4&ab_channel=CoreySchafer
 // CodePen: https://codepen.io/CoreyMSchafer/pen/MYePYd?editors=0010
 // Methods covered in this exercise: slice() and splice()
 

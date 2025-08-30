@@ -1,5 +1,5 @@
 // YouTube Playlist: https://www.youtube.com/playlist?list=PL-osiE80TeTucQUM10Ezv4S7SVoFozLMK
-// Video for this Part 1 Exercise: https://www.youtube.com/watch?v=8JgU2WmrZXI&list=PL-osiE80TeTucQUM10Ezv4S7SVoFozLMK&index=2&ab_channel=CoreySchafer
+// Video for this Part 4 Exercise: https://www.youtube.com/watch?v=JskeRdu_X8Q&list=PL-osiE80TeTucQUM10Ezv4S7SVoFozLMK&index=5&ab_channel=CoreySchafer
 // CodePen: https://codepen.io/CoreyMSchafer/pen/MYePYd?editors=0010
 // Methods covered in this exercise: sort()
 
@@ -9,11 +9,11 @@ var output13 = document.getElementById("example13") || "<div></div>";
 // Alters Original
 // By Default, Sorts by Unicode
 
-//var array13 = [4,3,2,1,10,20,30,40];
+var array13 = [4, 3, 2, 1, 10, 20, 30, 40];
 
 //var array13 = ['Jack', 'Jill', 'Corey', 'Pete', 'anne'];
 
-//output13.innerHTML += 'Original:<br>' + array13.join(', ') + '<hr>';
+output13.innerHTML += "Original:<br>" + array13.join(", ") + "<hr>";
 
 // CODE sortNum and sortAlpha
 
