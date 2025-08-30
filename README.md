@@ -8,7 +8,7 @@ Codes taken from the [CodePen](https://codepen.io/CoreyMSchafer/pen/MYePYd?edito
 
 1. [Part 1](https://www.youtube.com/watch?v=8JgU2WmrZXI&list=PL-osiE80TeTucQUM10Ezv4S7SVoFozLMK&index=2&ab_channel=CoreySchafer): `isArray()`, `length`, `indexOf()`, `lastIndexOf()`, `push()`, `pop()`, `unshift()`, and `shift()`.
 
-2. [Part 2](https://www.youtube.com/watch?v=nAWVYFEzoY8&list=PL-osiE80TeTucQUM10Ezv4S7SVoFozLMK&index=4&ab_channel=CoreySchafer): `toString()`, `reverse()`, `concat()`, and `join()`.
+2. [Part 2](https://www.youtube.com/watch?v=nAWVYFEzoY8&list=PL-osiE80TeTucQUM10Ezv4S7SVoFozLMK&index=4&ab_channel=CoreySchafer): `toString()`, `forEach()`, `reverse()`, `concat()`, and `join()`.
 
 3. [Part 3](https://www.youtube.com/watch?v=cdPS-lmlwco&list=PL-osiE80TeTucQUM10Ezv4S7SVoFozLMK&index=4&ab_channel=CoreySchafer): `slice()` and `splice()`.
 
