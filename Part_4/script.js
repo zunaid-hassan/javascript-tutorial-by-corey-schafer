@@ -2,9 +2,12 @@
 // Video for this Part 4 Exercise: https://www.youtube.com/watch?v=JskeRdu_X8Q&list=PL-osiE80TeTucQUM10Ezv4S7SVoFozLMK&index=5&ab_channel=CoreySchafer
 // CodePen: https://codepen.io/CoreyMSchafer/pen/MYePYd?editors=0010
 // Methods covered in this exercise: sort()
-// MDN Doc: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort
+// MDN Doc:
+//    1. sort(): https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort
 
 var output13 = document.getElementById("example13") || "<div></div>";
+
+// ☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰
 
 // sort() Example
 // Alters Original

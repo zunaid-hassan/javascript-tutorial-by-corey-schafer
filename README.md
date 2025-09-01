@@ -2,7 +2,7 @@
 
 These are the exercise files accompanying [Corey M Schafer](https://github.com/CoreyMSchafer)'s YouTube tutorial series, [JavaScript Tutorials](https://www.youtube.com/playlist?list=PL-osiE80TeTucQUM10Ezv4S7SVoFozLMK), on **array methods**.
 
-Codes taken from the [CodePen](https://codepen.io/CoreyMSchafer/pen/MYePYd?editors=0010) of this tutorial series.
+Codes have been taken from the [CodePen](https://codepen.io/CoreyMSchafer/pen/MYePYd?editors=0010) of this tutorial series.
 
 ### Playlist Contents:
 
@@ -19,3 +19,19 @@ Codes taken from the [CodePen](https://codepen.io/CoreyMSchafer/pen/MYePYd?edito
 6. [Part 6](https://www.youtube.com/watch?v=1gupsllu5wQ&list=PL-osiE80TeTucQUM10Ezv4S7SVoFozLMK&index=7&ab_channel=CoreySchafer): `reduce()` and `reduceRight()`.
 
 7. [Part 7](https://www.youtube.com/watch?v=qxzp4X6sfGo&list=PL-osiE80TeTucQUM10Ezv4S7SVoFozLMK&index=8&ab_channel=CoreySchafer): `map()` and chaining together methods.
+
+#### MDN Docs:
+
+1.  [isArray()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/isArray), [length](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length), [indexOf()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf), [lastIndexOf()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/lastIndexOf), [push()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push), [pop()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/pop), [unshift()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/unshift), [shift()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift)
+
+2.  [toString()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/toString), [forEach()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach), [reverse()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reverse), [concat()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat), [join()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join)
+
+3.  [slice()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice), [splice()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
+
+4.  [sort()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)
+
+5.  [filter()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter), [every()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/every), [some()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/some)
+
+6.  [reduce()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce), [reduceRight()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduceRight)
+
+7.  [map()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)

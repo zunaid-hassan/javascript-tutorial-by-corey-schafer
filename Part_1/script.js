@@ -2,12 +2,23 @@
 // Video for this Part 1 Exercise: https://www.youtube.com/watch?v=8JgU2WmrZXI&list=PL-osiE80TeTucQUM10Ezv4S7SVoFozLMK&index=2&ab_channel=CoreySchafer
 // CodePen: https://codepen.io/CoreyMSchafer/pen/MYePYd?editors=0010
 // Methods covered in this exercise: isArray(), length, indexOf(), lastIndexOf(), push(), pop(), unshift(), and shift()
+// MDN Docs:
+//    1. isArray(): https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/isArray
+//    2. length: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length
+//    3. indexOf(): https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf
+//    4. lastIndexOf(): https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/lastIndexOf
+//    5. push(): developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push
+//    6. pop(): https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/pop
+//    7. unshift(): https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/unshift
+//    8. shift(): https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift
 
-var output1 = document.getElementById("example1") || "<div></div>";
+https: var output1 = document.getElementById("example1") || "<div></div>";
 var output2 = document.getElementById("example2") || "<div></div>";
 var output3 = document.getElementById("example3") || "<div></div>";
 var output4 = document.getElementById("example4") || "<div></div>";
 var output5 = document.getElementById("example5") || "<div></div>";
+
+// ☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰☰
 
 // isArray() Example
 // Returns Boolean
@@ -37,11 +48,11 @@ var arrayLen;
 
 // output2.innerHTML = "Length: " + arrayLen;
 
-var sum = 0;
+// var sum = 0;
 
-for (var i = 0; i < array2.length; i++) {
-  sum += array2[i];
-}
+// for (var i = 0; i < array2.length; i++) {
+//   sum += array2[i];
+// }
 
 // output2.innerHTML += "Total: " + sum;
 
@@ -54,10 +65,10 @@ for (var i = 0; i < array2.length; i++) {
 
 var array31 = [1, 2, 3, 1, 2, 3, 1, 2, 3];
 
-// var indexOfThree = ;
+// var indexOfThreejj;
 // Start position
 
-output3.innerHTML = "Index of 3: " + indexOfThree + "<hr>";
+// output3.innerHTML = "Index of 3: " + indexOfThree + "<hr>";
 
 // var array32 = ["Corey", "Rob", "Micky", "Rob", "Stan"];
 
@@ -80,22 +91,18 @@ output3.innerHTML = "Index of 3: " + indexOfThree + "<hr>";
 var array4 = [1, 2, 3];
 
 // Push One
-array4.push("One");
 
-output4.innerHTML += "Push: " + array4.toString() + "<hr>";
+// output4.innerHTML += "Push: " + array4.toString() + "<hr>";
 
 // Push Two
-array4.push("Two");
 
 // output4.innerHTML += "Push: " + array4.toString() + "<hr>";
 
 // POP
-// array4.pop();
 
 // output4.innerHTML += "Pop: " + array4.toString() + "<hr>";
 
 // POP
-// array4.pop();
 
 // output4.innerHTML += "Pop: " + array4.toString();
 
@@ -110,23 +117,19 @@ array4.push("Two");
 var array5 = [1, 2, 3];
 
 //Unshift One
-array5.unshift("One");
 
-output5.innerHTML += "Unshift: " + array5.toString() + "<hr>";
+// output5.innerHTML += "Unshift: " + array5.toString() + "<hr>";
 
 //Unshift Two
-array5.unshift("Two");
 
-output5.innerHTML += "Unshift: " + array5.toString() + "<hr>";
-
-//Shift
-array5.shift();
-
-output5.innerHTML += "Shift: " + array5.toString() + "<hr>";
+// output5.innerHTML += "Unshift: " + array5.toString() + "<hr>";
 
 //Shift
-array5.shift();
 
-output5.innerHTML += "Shift: " + array5.toString();
+// output5.innerHTML += "Shift: " + array5.toString() + "<hr>";
+
+//Shift
+
+// output5.innerHTML += "Shift: " + array5.toString();
 
 // END shift() / unshift()
